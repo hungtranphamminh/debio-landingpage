@@ -111,6 +111,7 @@ export default function Footer() {
             <Link
               href={item.url}
               target="_blank"
+              rel="noopener noreferrer"
               className="size-8 flex items-center relative justify-center"
               key={item.icon}
             >
@@ -138,6 +139,7 @@ export default function Footer() {
                   <Link
                     href={link.url}
                     target="_blank"
+                    rel="noopener noreferrer"
                     key={index}
                     className=" text-[#798675] text-[16px] leading-3 font-medium tracking-[-0.24px]"
                   >
@@ -167,6 +169,8 @@ export default function Footer() {
             <div className="items-center justify-end  gap-5 hidden md:flex">
               {SOCIAL_LINKS.map((item, index) => (
                 <Link
+                  target="_blank"
+                  rel="noopener noreferrer"
                   href={item.url}
                   className="size-8 flex items-center justify-center"
                   key={index}

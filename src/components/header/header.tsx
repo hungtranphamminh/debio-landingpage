@@ -31,6 +31,7 @@ export default function Header() {
           <button className="text-[#798675] uppercase">Documentation</button>
           <Link
             target="_blank"
+            rel="noopener noreferrer"
             className="text-[#798675]"
             href={"https://pump.fun/coin/EBSizwYBkVnZgViSraPFXqMtwAuioKmNnjZkcgy1pump"}
           >
@@ -45,6 +46,8 @@ export default function Header() {
           bg-[linear-gradient(180deg,rgba(71,195,77,0.12)_0%,rgba(255,255,255,0.12)_100%)] border border-[rgba(255,255,255,0.04)]"
           >
             <Link
+              target="_blank"
+              rel="noopener noreferrer"
               href={"https://t.me/cell_protocol"}
               className="md:w-6 md:h-6 h-4 w-4 relative"
             >
@@ -61,6 +64,8 @@ export default function Header() {
           bg-[linear-gradient(180deg,rgba(71,195,77,0.12)_0%,rgba(255,255,255,0.12)_100%)] border border-[rgba(255,255,255,0.04)]"
           >
             <Link
+              target="_blank"
+              rel="noopener noreferrer"
               href={"https://x.com/CellProtocol_"}
               className="md:w-6 md:h-6 h-4 w-4 relative"
             >
